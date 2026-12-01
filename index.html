@@ -10,6 +10,8 @@
   html { background: #070B14; color: #ECEEF3; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
   body { min-height: 100vh; margin: 0; display: grid; place-items: center; text-align: center; padding: 24px; }
   a { color: #E9C27A; }
+  p { margin: 0; opacity: 0; animation: later 0s 3s forwards; }   /* the message only appears if the redirect has not happened after 3 seconds */
+  @keyframes later { to { opacity: 1; } }
 </style>
 </head>
 <body>
